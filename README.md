@@ -1,4 +1,4 @@
-# Overflow — contagem de pessoas
+# VisionCount — contagem de pessoas
 
 Conta entradas e saídas de pessoas com uma webcam (YOLO + ByteTrack, somente CPU) e
 mostra os dados num painel web (Flask) com login, separado por empresa.
